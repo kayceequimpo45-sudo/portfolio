@@ -1,0 +1,127 @@
+/* Global body styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #e0e0e0;
+
+  /* Navy ↔ Violet animated gradient background */
+  background: linear-gradient(135deg, navy, violet);
+  background-size: 400% 400%;
+  animation: gradientShift 10s ease infinite;
+}
+
+/* Gradient animation keyframes */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Header */
+header {
+  background: rgba(10, 15, 28, 0.8);
+  color: #fff;
+  text-align: center;
+  padding: 2rem;
+  box-shadow: 0 0 20px #7f00ff;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #00f0ff;
+  text-shadow: 0 0 10px #00f0ff;
+}
+
+/* Profile picture */
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;   /* circle shape */
+  object-fit: cover;
+  display: block;
+  margin: 20px auto;
+
+  /* Gradient border that shifts colors */
+  background: linear-gradient(135deg, navy, violet);
+  padding: 5px;
+
+  /* Floating + color animation */
+  animation: floatProfile 4s ease-in-out infinite,
+             colorShift 6s ease-in-out infinite;
+
+  box-shadow: 0 0 20px violet;
+}
+
+/* Floating animation */
+@keyframes floatProfile {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+/* Color shifting animation */
+@keyframes colorShift {
+  0% { background: linear-gradient(135deg, navy, violet); }
+  50% { background: linear-gradient(135deg, violet, navy); }
+  100% { background: linear-gradient(135deg, navy, violet); }
+}
+
+/* Links */
+a {
+  color: #39ff14;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #ff00ff;
+  text-shadow: 0 0 8px #ff00ff;
+}
+
+/* Glowing Start Button */
+.start-btn {
+  background: linear-gradient(135deg, navy, violet);
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 50px;
+  cursor: pointer;
+
+  /* Glow + pulse */
+  box-shadow: 0 0 20px #7f00ff, 0 0 40px #00f0ff;
+  animation: pulseGlow 2s infinite;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px #ff00ff, 0 0 60px #00f0ff;
+}
+
+/* Pulse glow animation */
+@keyframes pulseGlow {
+  0% { box-shadow: 0 0 20px #7f00ff, 0 0 40px #00f0ff; }
+  50% { box-shadow: 0 0 40px #ff00ff, 0 0 80px #00f0ff; }
+  100% { box-shadow: 0 0 20px #7f00ff, 0 0 40px #00f0ff; }
+}
+
+/* Sections */
+section {
+  margin: 2rem auto;
+  padding: 2rem;
+  max-width: 900px;
+  background: rgba(20, 20, 30, 0.8);
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(127, 0, 255, 0.5);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #111;
+  color: #888;
+}
